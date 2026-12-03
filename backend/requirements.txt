@@ -1,0 +1,17 @@
+fastapi
+email-validator
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
+pydantic-settings
+python-multipart
+scikit-learn
+joblib
+pandas
+requests
+apscheduler<4
+anthropic
+tzdata
